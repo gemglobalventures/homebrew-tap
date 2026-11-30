@@ -1,6 +1,6 @@
 cask "voxcarrel" do
-  version "0.1.20"
-  sha256 "09ed0e76786ec0b3feec9ab38572a4365ffdfcb208e7f5baf44b4992d506ae32"
+  version "0.1.21"
+  sha256 "c40805bb3024a94ef7a89127796e7c0456ca1fc369b828a36ce69c3f87662546"
 
   url "https://github.com/gemglobalventures/voxcarrel/releases/download/v#{version}/VoxCarrel-#{version}.zip",
       verified: "github.com/gemglobalventures/voxcarrel/"
@@ -14,7 +14,6 @@ cask "voxcarrel" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :sequoia
 
   app "VoxCarrel.app"
