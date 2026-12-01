@@ -5,7 +5,7 @@ cask "voxcarrel" do
   url "https://github.com/gemglobalventures/voxcarrel/releases/download/v#{version}/VoxCarrel-#{version}.zip",
       verified: "github.com/gemglobalventures/voxcarrel/"
   name "VoxCarrel"
-  desc "Library manager for audiobooks and ebooks"
+  desc "Library manager for audiobooks, ebooks and comics"
   homepage "https://voxcarrel.com/"
 
   livecheck do
