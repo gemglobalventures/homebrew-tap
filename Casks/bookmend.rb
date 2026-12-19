@@ -1,6 +1,6 @@
 cask "bookmend" do
-  version "0.2.3"
-  sha256 "3016aed5f11c0c3f9d8f52f80097b00425de8cbc54d3faa159d9a39db754506f"
+  version "0.2.4"
+  sha256 "07d84d90c6528bbeef59e1e5a0b1a63fa50c303920c6f41087dcf561d873b3f8"
 
   url "https://github.com/gvdb-dev/bookmend/releases/download/v#{version}/bookmend-#{version}.zip"
   name "BookMend"
