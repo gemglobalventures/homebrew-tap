@@ -1,6 +1,6 @@
 cask "voxcarrel" do
-  version "1.2.0"
-  sha256 "937dda523aa042a6d48b84931b1fdc293c3aab730e9777bf84bc9cbd30242937"
+  version "1.2.1"
+  sha256 "2650b029395155f8f7999fd03e68fce5a2cc8cf84755e80dbeb62a0aceade173"
 
   url "https://github.com/gemglobalventures/voxcarrel/releases/download/v#{version}/VoxCarrel-#{version}.zip",
       verified: "github.com/gemglobalventures/voxcarrel/"
